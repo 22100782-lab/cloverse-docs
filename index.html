@@ -388,6 +388,12 @@ body.rtl .callout { border-left: none; border-right: 3px solid var(--red); borde
     <span data-i18n="nav_contracts">Contract Addresses</span>
   </div>
 
+  <div class="sidebar-section-label" data-i18n="sidebar_rewards">REWARDS</div>
+  <div class="sidebar-item" data-section="leaderboard">
+    <span class="icon">🏆</span>
+    <span data-i18n="nav_leaderboard">Leaderboard & Rewards</span>
+  </div>
+
   <div class="sidebar-footer">Cloverse Protocol © 2026</div>
 </nav>
 
@@ -455,6 +461,7 @@ body.rtl .callout { border-left: none; border-right: 3px solid var(--red); borde
     <ul>
       <li data-i18n="mech_1"><strong>Blockchain:</strong> Powered by Chiliz Chain (Mainnet).</li>
       <li data-i18n="mech_2"><strong>Round Frequency:</strong> Rolling rounds occur every 10 minutes.</li>
+      <li data-i18n="mech_entry"><strong>Entry Limits:</strong> To maintain pool balance and prevent potential manipulation by whales, the minimum entry is set to <strong>50 CHZ</strong>, and the maximum entry per round is capped at <strong>50,000 CHZ</strong>.</li>
       <li data-i18n="mech_3"><strong>Platform Fee:</strong> A small portion of the total prize pool is allocated to <strong>$FAN</strong>. These funds are dedicated to continuous platform development and are also subject to buyback and burn.</li>
       <li data-i18n="mech_4"><strong>Winnings:</strong> Users can claim their rewards immediately after a round is finalized and on-chain data is verified.</li>
     </ul>
@@ -521,6 +528,17 @@ body.rtl .callout { border-left: none; border-right: 3px solid var(--red); borde
       <span class="value tbd" data-i18n="tbd">To be announced</span>
     </div>
   </div>
+
+  <!-- Leaderboard -->
+  <div class="content section" id="leaderboard">
+    <h1><span class="emoji">🏆</span> <span data-i18n="lb_t">Leaderboard &amp; Seasonal Rewards</span></h1>
+    <p class="subtitle" data-i18n="lb_sub">Compete against other predictors and climb the ranks to earn exclusive extra rewards.</p>
+    <p data-i18n="lb_intro">UP &amp; DOWN offers more than just single-round victories. Compete against other predictors and climb the ranks to earn exclusive extra rewards!</p>
+    <ul>
+      <li data-i18n="lb_1"><strong>Weekly Rankings:</strong> The top 10 players with the highest win rate and total prediction volume each week will receive a share of a bonus pool funded by <strong>$FAN</strong> tokens.</li>
+      <li data-i18n="lb_2"><strong>Milestone NFTs:</strong> Achieve a 5-win streak or reach specific volume milestones to unlock exclusive, soul-bound profile NFTs on the Chiliz Chain, proving your status as a top predictor.</li>
+    </ul>
+  </div>
 </div>
 
 <script>
@@ -529,8 +547,13 @@ body.rtl .callout { border-left: none; border-right: 3px solid var(--red); borde
 // ========================================
 const t = {
   en: {
-    sidebar_intro:"INTRODUCTION", sidebar_guide:"PRODUCT GUIDE", sidebar_infra:"INFRASTRUCTURE",
-    nav_overview:"Overview", nav_how:"How It Works", nav_mech:"Mechanics & Fees", nav_out:"Outcomes & Rules", nav_oracle:"Price Feeds", nav_contracts:"Contract Addresses",
+    sidebar_intro:"INTRODUCTION", sidebar_guide:"PRODUCT GUIDE", sidebar_infra:"INFRASTRUCTURE", sidebar_rewards:"REWARDS",
+    nav_overview:"Overview", nav_how:"How It Works", nav_mech:"Mechanics & Fees", nav_out:"Outcomes & Rules", nav_oracle:"Price Feeds", nav_contracts:"Contract Addresses", nav_leaderboard:"Leaderboard & Rewards",
+    mech_entry:"<strong>Entry Limits:</strong> To maintain pool balance and prevent potential manipulation by whales, the minimum entry is set to <strong>50 CHZ</strong>, and the maximum entry per round is capped at <strong>50,000 CHZ</strong>.",
+    lb_t:"Leaderboard & Seasonal Rewards", lb_sub:"Compete against other predictors and climb the ranks to earn exclusive extra rewards.",
+    lb_intro:"UP & DOWN offers more than just single-round victories. Compete against other predictors and climb the ranks to earn exclusive extra rewards!",
+    lb_1:"<strong>Weekly Rankings:</strong> The top 10 players with the highest win rate and total prediction volume each week will receive a share of a bonus pool funded by <strong>$FAN</strong> tokens.",
+    lb_2:"<strong>Milestone NFTs:</strong> Achieve a 5-win streak or reach specific volume milestones to unlock exclusive, soul-bound profile NFTs on the Chiliz Chain, proving your status as a top predictor.",
     search:"Search...", title_up:"UP", title_down:"DOWN",
     overview_sub:"Predict the trend, raise your stakes, and win.",
     overview_p1:"<strong>UP & DOWN</strong> is a decentralized, high-fidelity prediction platform built on the Chiliz Chain. It allows you to capitalize on the price movements of CHZ in real time.",
@@ -564,8 +587,13 @@ const t = {
     contracts_t:"Contract Addresses", contracts_sub:"On-chain contract references for Cloverse.", tbd:"To be announced"
   },
   zh: {
-    sidebar_intro:"介绍", sidebar_guide:"产品指南", sidebar_infra:"基础设施",
-    nav_overview:"概览", nav_how:"使用方法", nav_mech:"机制与费用", nav_out:"结果与规则", nav_oracle:"价格信息源", nav_contracts:"合约地址",
+    sidebar_intro:"介绍", sidebar_guide:"产品指南", sidebar_infra:"基础设施", sidebar_rewards:"奖励",
+    nav_overview:"概览", nav_how:"使用方法", nav_mech:"机制与费用", nav_out:"结果与规则", nav_oracle:"价格信息源", nav_contracts:"合约地址", nav_leaderboard:"排行榜与奖励",
+    mech_entry:"<strong>参与限额：</strong>为维持池子平衡并防止鲸鱼潜在操纵，最低参与金额为<strong>50 CHZ</strong>，每回合最高参与金额上限为<strong>50,000 CHZ</strong>。",
+    lb_t:"排行榜与季节奖励", lb_sub:"与其他预测者竞争，攀升排名，赢取独家额外奖励。",
+    lb_intro:"UP & DOWN不仅仅是单回合胜利。与其他预测者竞争，攀升排名，赢取独家额外奖励！",
+    lb_1:"<strong>每周排名：</strong>每周胜率和总预测量最高的前10名玩家将分享由<strong>$FAN</strong>代币资助的奖金池。",
+    lb_2:"<strong>里程碑NFT：</strong>达成5连胜或达到特定交易量里程碑，即可解锁Chiliz Chain上独家、灵魂绑定的个人资料NFT，证明您作为顶级预测者的地位。",
     search:"搜索...", title_up:"UP", title_down:"DOWN",
     overview_sub:"预测趋势，提高赌注，赢取奖励。",
     overview_p1:"<strong>UP & DOWN</strong>是一个建立在Chiliz Chain上的去中心化高保真预测平台，让您实时利用CHZ价格变动获利。",
@@ -599,8 +627,13 @@ const t = {
     contracts_t:"合约地址", contracts_sub:"Cloverse的链上合约引用。", tbd:"待公布"
   },
   es: {
-    sidebar_intro:"INTRODUCCIÓN", sidebar_guide:"GUÍA DEL PRODUCTO", sidebar_infra:"INFRAESTRUCTURA",
-    nav_overview:"Resumen", nav_how:"Cómo Funciona", nav_mech:"Mecánica y Comisiones", nav_out:"Resultados y Reglas", nav_oracle:"Feeds de Precio", nav_contracts:"Direcciones de Contrato",
+    sidebar_intro:"INTRODUCCIÓN", sidebar_guide:"GUÍA DEL PRODUCTO", sidebar_infra:"INFRAESTRUCTURA", sidebar_rewards:"RECOMPENSAS",
+    nav_overview:"Resumen", nav_how:"Cómo Funciona", nav_mech:"Mecánica y Comisiones", nav_out:"Resultados y Reglas", nav_oracle:"Feeds de Precio", nav_contracts:"Direcciones de Contrato", nav_leaderboard:"Clasificación y Recompensas",
+    mech_entry:"<strong>Límites de Entrada:</strong> Para mantener el equilibrio del pool y prevenir posibles manipulaciones por ballenas, la entrada mínima es de <strong>50 CHZ</strong>, y la entrada máxima por ronda está limitada a <strong>50,000 CHZ</strong>.",
+    lb_t:"Clasificación y Recompensas de Temporada", lb_sub:"Compite contra otros predictores y sube en la clasificación para ganar recompensas exclusivas.",
+    lb_intro:"UP & DOWN ofrece más que victorias de una sola ronda. ¡Compite contra otros predictores y sube en el ranking para ganar recompensas extra exclusivas!",
+    lb_1:"<strong>Rankings Semanales:</strong> Los 10 mejores jugadores con la mayor tasa de victorias y volumen total de predicciones cada semana recibirán una parte del pool de bonos financiado con tokens <strong>$FAN</strong>.",
+    lb_2:"<strong>NFTs de Hito:</strong> Logra una racha de 5 victorias o alcanza hitos específicos de volumen para desbloquear NFTs de perfil exclusivos y soul-bound en Chiliz Chain, demostrando tu estatus como predictor de élite.",
     search:"Buscar...", title_up:"UP", title_down:"DOWN",
     overview_sub:"Predice la tendencia, sube tus apuestas y gana.",
     overview_p1:"<strong>UP & DOWN</strong> es una plataforma de predicción descentralizada y de alta fidelidad construida en Chiliz Chain. Permite capitalizar los movimientos del precio de CHZ en tiempo real.",
@@ -634,8 +667,13 @@ const t = {
     contracts_t:"Direcciones de Contrato", contracts_sub:"Referencias on-chain de Cloverse.", tbd:"Por anunciar"
   },
   hi: {
-    sidebar_intro:"परिचय", sidebar_guide:"उत्पाद गाइड", sidebar_infra:"बुनियादी ढांचा",
-    nav_overview:"अवलोकन", nav_how:"कैसे काम करता है", nav_mech:"तंत्र और शुल्क", nav_out:"परिणाम और नियम", nav_oracle:"मूल्य फ़ीड", nav_contracts:"कॉन्ट्रैक्ट पते",
+    sidebar_intro:"परिचय", sidebar_guide:"उत्पाद गाइड", sidebar_infra:"बुनियादी ढांचा", sidebar_rewards:"पुरस्कार",
+    nav_overview:"अवलोकन", nav_how:"कैसे काम करता है", nav_mech:"तंत्र और शुल्क", nav_out:"परिणाम और नियम", nav_oracle:"मूल्य फ़ीड", nav_contracts:"कॉन्ट्रैक्ट पते", nav_leaderboard:"लीडरबोर्ड और पुरस्कार",
+    mech_entry:"<strong>एंट्री सीमा:</strong> पूल संतुलन बनाए रखने और व्हेल द्वारा संभावित हेरफेर को रोकने के लिए, न्यूनतम एंट्री <strong>50 CHZ</strong> निर्धारित है, और प्रति राउंड अधिकतम एंट्री <strong>50,000 CHZ</strong> तक सीमित है।",
+    lb_t:"लीडरबोर्ड और सीजनल पुरस्कार", lb_sub:"अन्य भविष्यवक्ताओं के साथ प्रतिस्पर्धा करें और विशेष अतिरिक्त पुरस्कार अर्जित करने के लिए रैंक में चढ़ें।",
+    lb_intro:"UP & DOWN सिर्फ एकल-राउंड जीत से अधिक प्रदान करता है। अन्य भविष्यवक्ताओं के साथ प्रतिस्पर्धा करें और विशेष अतिरिक्त पुरस्कार अर्जित करने के लिए रैंकिंग में चढ़ें!",
+    lb_1:"<strong>साप्ताहिक रैंकिंग:</strong> प्रत्येक सप्ताह उच्चतम जीत दर और कुल भविष्यवाणी वॉल्यूम वाले शीर्ष 10 खिलाड़ियों को <strong>$FAN</strong> टोकन द्वारा वित्त पोषित बोनस पूल का हिस्सा मिलेगा।",
+    lb_2:"<strong>माइलस्टोन NFT:</strong> 5 जीत की लकीर प्राप्त करें या विशिष्ट वॉल्यूम माइलस्टोन तक पहुंचें और Chiliz Chain पर विशेष, सोल-बाउंड प्रोफाइल NFTs अनलॉक करें, जो शीर्ष भविष्यवक्ता के रूप में आपकी स्थिति को साबित करता है।",
     search:"खोजें...", title_up:"UP", title_down:"DOWN",
     overview_sub:"ट्रेंड का अनुमान लगाएं, दांव बढ़ाएं और जीतें।",
     overview_p1:"<strong>UP & DOWN</strong> Chiliz Chain पर बना एक विकेंद्रीकृत, उच्च-गुणवत्ता वाला भविष्यवाणी प्लेटफ़ॉर्म है। यह आपको CHZ की कीमत में बदलाव से वास्तविक समय में लाभ कमाने देता है।",
@@ -669,8 +707,13 @@ const t = {
     contracts_t:"कॉन्ट्रैक्ट पते", contracts_sub:"Cloverse के ऑन-चेन कॉन्ट्रैक्ट संदर्भ।", tbd:"घोषित किया जाना है"
   },
   ar: {
-    sidebar_intro:"مقدمة", sidebar_guide:"دليل المنتج", sidebar_infra:"البنية التحتية",
-    nav_overview:"نظرة عامة", nav_how:"كيف يعمل", nav_mech:"الآلية والرسوم", nav_out:"النتائج والقواعد", nav_oracle:"موجزات الأسعار", nav_contracts:"عناوين العقود",
+    sidebar_intro:"مقدمة", sidebar_guide:"دليل المنتج", sidebar_infra:"البنية التحتية", sidebar_rewards:"المكافآت",
+    nav_overview:"نظرة عامة", nav_how:"كيف يعمل", nav_mech:"الآلية والرسوم", nav_out:"النتائج والقواعد", nav_oracle:"موجزات الأسعار", nav_contracts:"عناوين العقود", nav_leaderboard:"لوحة المتصدرين والمكافآت",
+    mech_entry:"<strong>حدود الدخول:</strong> للحفاظ على توازن المجمع ومنع التلاعب المحتمل من قبل الحيتان، الحد الأدنى للدخول هو <strong>50 CHZ</strong>، والحد الأقصى للدخول في كل جولة <strong>50,000 CHZ</strong>.",
+    lb_t:"لوحة المتصدرين والمكافآت الموسمية", lb_sub:"تنافس مع المتنبئين الآخرين واصعد في الترتيب لكسب مكافآت إضافية حصرية.",
+    lb_intro:"UP & DOWN يقدم أكثر من مجرد انتصارات الجولة الواحدة. تنافس مع المتنبئين الآخرين واصعد في الترتيب لكسب مكافآت إضافية حصرية!",
+    lb_1:"<strong>التصنيفات الأسبوعية:</strong> أفضل 10 لاعبين بأعلى معدل فوز وحجم تنبؤ إجمالي كل أسبوع سيحصلون على حصة من مجمع المكافآت الممول بواسطة رموز <strong>$FAN</strong>.",
+    lb_2:"<strong>NFTs الإنجازات:</strong> حقق سلسلة من 5 انتصارات أو وصل إلى إنجازات حجم محددة لفتح NFTs ملف شخصي حصرية ومرتبطة بالروح على Chiliz Chain، لإثبات مكانتك كمتنبئ من الدرجة الأولى.",
     search:"بحث...", title_up:"UP", title_down:"DOWN",
     overview_sub:"توقع الاتجاه، ارفع رهاناتك، واربح.",
     overview_p1:"<strong>UP & DOWN</strong> منصة تنبؤ لامركزية عالية الدقة مبنية على Chiliz Chain. تتيح لك الاستفادة من تحركات سعر CHZ في الوقت الفعلي.",
@@ -704,8 +747,13 @@ const t = {
     contracts_t:"عناوين العقود", contracts_sub:"مراجع العقود على السلسلة لـ Cloverse.", tbd:"سيُعلن عنه"
   },
   pt: {
-    sidebar_intro:"INTRODUÇÃO", sidebar_guide:"GUIA DO PRODUTO", sidebar_infra:"INFRAESTRUTURA",
-    nav_overview:"Visão Geral", nav_how:"Como Funciona", nav_mech:"Mecânica e Taxas", nav_out:"Resultados e Regras", nav_oracle:"Feeds de Preço", nav_contracts:"Endereços de Contrato",
+    sidebar_intro:"INTRODUÇÃO", sidebar_guide:"GUIA DO PRODUTO", sidebar_infra:"INFRAESTRUTURA", sidebar_rewards:"RECOMPENSAS",
+    nav_overview:"Visão Geral", nav_how:"Como Funciona", nav_mech:"Mecânica e Taxas", nav_out:"Resultados e Regras", nav_oracle:"Feeds de Preço", nav_contracts:"Endereços de Contrato", nav_leaderboard:"Classificação e Recompensas",
+    mech_entry:"<strong>Limites de Entrada:</strong> Para manter o equilíbrio do pool e prevenir potencial manipulação por baleias, a entrada mínima é de <strong>50 CHZ</strong>, e a entrada máxima por rodada é limitada a <strong>50,000 CHZ</strong>.",
+    lb_t:"Classificação e Recompensas Sazonais", lb_sub:"Compita contra outros preditores e suba no ranking para ganhar recompensas extras exclusivas.",
+    lb_intro:"UP & DOWN oferece mais do que apenas vitórias de rodada única. Compita contra outros preditores e suba no ranking para ganhar recompensas extras exclusivas!",
+    lb_1:"<strong>Rankings Semanais:</strong> Os 10 melhores jogadores com a maior taxa de vitórias e volume total de previsão a cada semana receberão uma parte de um pool de bônus financiado por tokens <strong>$FAN</strong>.",
+    lb_2:"<strong>NFTs de Marco:</strong> Alcance uma sequência de 5 vitórias ou atinja marcos específicos de volume para desbloquear NFTs de perfil exclusivos e soul-bound na Chiliz Chain, provando seu status como preditor de topo.",
     search:"Pesquisar...", title_up:"UP", title_down:"DOWN",
     overview_sub:"Preveja a tendência, aumente suas apostas e vença.",
     overview_p1:"<strong>UP & DOWN</strong> é uma plataforma de previsão descentralizada e de alta fidelidade construída na Chiliz Chain. Permite capitalizar os movimentos de preço do CHZ em tempo real.",
@@ -739,8 +787,13 @@ const t = {
     contracts_t:"Endereços de Contrato", contracts_sub:"Referências de contratos on-chain da Cloverse.", tbd:"A ser anunciado"
   },
   ru: {
-    sidebar_intro:"ВВЕДЕНИЕ", sidebar_guide:"РУКОВОДСТВО", sidebar_infra:"ИНФРАСТРУКТУРА",
-    nav_overview:"Обзор", nav_how:"Как это работает", nav_mech:"Механика и комиссии", nav_out:"Результаты и правила", nav_oracle:"Ценовые фиды", nav_contracts:"Адреса контрактов",
+    sidebar_intro:"ВВЕДЕНИЕ", sidebar_guide:"РУКОВОДСТВО", sidebar_infra:"ИНФРАСТРУКТУРА", sidebar_rewards:"НАГРАДЫ",
+    nav_overview:"Обзор", nav_how:"Как это работает", nav_mech:"Механика и комиссии", nav_out:"Результаты и правила", nav_oracle:"Ценовые фиды", nav_contracts:"Адреса контрактов", nav_leaderboard:"Рейтинг и награды",
+    mech_entry:"<strong>Лимиты ставок:</strong> Для поддержания баланса пула и предотвращения возможных манипуляций китами, минимальная ставка составляет <strong>50 CHZ</strong>, а максимальная ставка за раунд ограничена <strong>50,000 CHZ</strong>.",
+    lb_t:"Рейтинг и сезонные награды", lb_sub:"Соревнуйтесь с другими предсказателями и поднимайтесь в рейтинге, чтобы получать эксклюзивные бонусы.",
+    lb_intro:"UP & DOWN предлагает больше, чем просто победы в одном раунде. Соревнуйтесь с другими предсказателями и поднимайтесь в рейтинге, чтобы получать эксклюзивные дополнительные награды!",
+    lb_1:"<strong>Еженедельные рейтинги:</strong> Топ-10 игроков с наивысшим процентом побед и общим объёмом прогнозов каждую неделю получат долю в бонусном пуле, финансируемом токенами <strong>$FAN</strong>.",
+    lb_2:"<strong>Milestone NFT:</strong> Достигните серии из 5 побед или определённых объёмов, чтобы разблокировать эксклюзивные soul-bound профильные NFT на Chiliz Chain, подтверждающие ваш статус топового предсказателя.",
     search:"Поиск...", title_up:"UP", title_down:"DOWN",
     overview_sub:"Предугадай тренд, подними ставки и побеждай.",
     overview_p1:"<strong>UP & DOWN</strong> — это децентрализованная платформа прогнозов высокой точности на Chiliz Chain. Позволяет зарабатывать на движениях цены CHZ в реальном времени.",
@@ -774,8 +827,13 @@ const t = {
     contracts_t:"Адреса контрактов", contracts_sub:"Ссылки на on-chain контракты Cloverse.", tbd:"Будет объявлено"
   },
   ja: {
-    sidebar_intro:"はじめに", sidebar_guide:"製品ガイド", sidebar_infra:"インフラ",
-    nav_overview:"概要", nav_how:"利用方法", nav_mech:"メカニズムと手数料", nav_out:"結果とルール", nav_oracle:"価格フィード", nav_contracts:"コントラクトアドレス",
+    sidebar_intro:"はじめに", sidebar_guide:"製品ガイド", sidebar_infra:"インフラ", sidebar_rewards:"報酬",
+    nav_overview:"概要", nav_how:"利用方法", nav_mech:"メカニズムと手数料", nav_out:"結果とルール", nav_oracle:"価格フィード", nav_contracts:"コントラクトアドレス", nav_leaderboard:"リーダーボード＆報酬",
+    mech_entry:"<strong>エントリー制限：</strong>プールバランス維持とクジラによる潜在的な操作防止のため、最低エントリーは<strong>50 CHZ</strong>、1ラウンドあたりの最大エントリーは<strong>50,000 CHZ</strong>に設定されています。",
+    lb_t:"リーダーボード＆シーズン報酬", lb_sub:"他の予測者と競い、ランキングを上げて限定の追加報酬を獲得しましょう。",
+    lb_intro:"UP & DOWNは単なる1ラウンドの勝利以上のものを提供します。他の予測者と競い、ランキングを上げて限定の追加報酬を獲得しましょう！",
+    lb_1:"<strong>週間ランキング：</strong>毎週最高の勝率と総予測ボリュームを持つトップ10プレイヤーは、<strong>$FAN</strong>トークンで賄われるボーナスプールの分け前を受け取ります。",
+    lb_2:"<strong>マイルストーンNFT：</strong>5連勝または特定のボリュームマイルストーンを達成すると、Chiliz Chain上で限定のソウルバウンド型プロフィールNFTがアンロックされ、トップ予測者としての地位を証明します。",
     search:"検索...", title_up:"UP", title_down:"DOWN",
     overview_sub:"トレンドを予測し、ステークを上げ、勝利を掴もう。",
     overview_p1:"<strong>UP & DOWN</strong>はChiliz Chain上に構築された分散型高精度予測プラットフォームです。CHZの価格変動をリアルタイムで活用できます。",
@@ -809,8 +867,13 @@ const t = {
     contracts_t:"コントラクトアドレス", contracts_sub:"Cloverseのオンチェーンコントラクト参照。", tbd:"発表予定"
   },
   fr: {
-    sidebar_intro:"INTRODUCTION", sidebar_guide:"GUIDE DU PRODUIT", sidebar_infra:"INFRASTRUCTURE",
-    nav_overview:"Aperçu", nav_how:"Comment ça marche", nav_mech:"Mécanique et frais", nav_out:"Résultats et règles", nav_oracle:"Flux de prix", nav_contracts:"Adresses de contrat",
+    sidebar_intro:"INTRODUCTION", sidebar_guide:"GUIDE DU PRODUIT", sidebar_infra:"INFRASTRUCTURE", sidebar_rewards:"RÉCOMPENSES",
+    nav_overview:"Aperçu", nav_how:"Comment ça marche", nav_mech:"Mécanique et frais", nav_out:"Résultats et règles", nav_oracle:"Flux de prix", nav_contracts:"Adresses de contrat", nav_leaderboard:"Classement et Récompenses",
+    mech_entry:"<strong>Limites d'entrée :</strong> Pour maintenir l'équilibre du pool et prévenir toute manipulation potentielle par les baleines, l'entrée minimum est fixée à <strong>50 CHZ</strong>, et l'entrée maximum par tour est plafonnée à <strong>50,000 CHZ</strong>.",
+    lb_t:"Classement et Récompenses Saisonnières", lb_sub:"Affrontez d'autres prédicteurs et montez dans le classement pour gagner des récompenses exclusives.",
+    lb_intro:"UP & DOWN offre plus que de simples victoires de tour unique. Affrontez d'autres prédicteurs et montez dans le classement pour gagner des récompenses bonus exclusives !",
+    lb_1:"<strong>Classements hebdomadaires :</strong> Les 10 meilleurs joueurs avec le meilleur taux de victoire et le volume total de prédictions chaque semaine recevront une part d'un pool de bonus financé par des tokens <strong>$FAN</strong>.",
+    lb_2:"<strong>NFTs Jalon :</strong> Réalisez une série de 5 victoires ou atteignez des jalons de volume spécifiques pour débloquer des NFTs de profil exclusifs et soul-bound sur Chiliz Chain, prouvant votre statut de prédicteur d'élite.",
     search:"Rechercher...", title_up:"UP", title_down:"DOWN",
     overview_sub:"Prédisez la tendance, augmentez vos mises et gagnez.",
     overview_p1:"<strong>UP & DOWN</strong> est une plateforme de prédiction décentralisée et haute fidélité construite sur Chiliz Chain. Elle permet de capitaliser sur les mouvements de prix de CHZ en temps réel.",
@@ -844,8 +907,13 @@ const t = {
     contracts_t:"Adresses de contrat", contracts_sub:"Références on-chain des contrats Cloverse.", tbd:"À annoncer"
   },
   ko: {
-    sidebar_intro:"소개", sidebar_guide:"제품 가이드", sidebar_infra:"인프라",
-    nav_overview:"개요", nav_how:"이용 방법", nav_mech:"메커니즘 및 수수료", nav_out:"결과 및 규칙", nav_oracle:"가격 피드", nav_contracts:"컨트랙트 주소",
+    sidebar_intro:"소개", sidebar_guide:"제품 가이드", sidebar_infra:"인프라", sidebar_rewards:"리워드",
+    nav_overview:"개요", nav_how:"이용 방법", nav_mech:"메커니즘 및 수수료", nav_out:"결과 및 규칙", nav_oracle:"가격 피드", nav_contracts:"컨트랙트 주소", nav_leaderboard:"리더보드 및 리워드",
+    mech_entry:"<strong>참가 한도:</strong> 풀 밸런스 유지 및 고래에 의한 잠재적 조작 방지를 위해, 최소 참가 금액은 <strong>50 CHZ</strong>, 라운드당 최대 참가 금액은 <strong>50,000 CHZ</strong>로 제한됩니다.",
+    lb_t:"리더보드 및 시즌 리워드", lb_sub:"다른 예측자들과 경쟁하고 순위를 올려 독점 추가 리워드를 획득하세요.",
+    lb_intro:"UP & DOWN은 단일 라운드 승리 그 이상을 제공합니다. 다른 예측자들과 경쟁하고 순위를 올려 독점 추가 리워드를 획득하세요!",
+    lb_1:"<strong>주간 랭킹:</strong> 매주 최고 승률과 총 예측 볼륨을 기록한 상위 10명 플레이어는 <strong>$FAN</strong> 토큰으로 조성된 보너스 풀의 일부를 받게 됩니다.",
+    lb_2:"<strong>마일스톤 NFT:</strong> 5연승을 달성하거나 특정 볼륨 마일스톤에 도달하면 칠리즈 체인 위에서 독점적인 소울바운드 프로필 NFT를 언락할 수 있으며, 이는 최상위 예측자로서의 지위를 증명합니다.",
     search:"검색...", title_up:"UP", title_down:"DOWN",
     overview_sub:"트렌드를 예측하고, 스테이크를 올리고, 승리하세요.",
     overview_p1:"<strong>UP & DOWN</strong>은 칠리즈 체인 위에 구축된 탈중앙화 고정밀 예측 플랫폼입니다. CHZ의 가격 변동을 실시간으로 활용할 수 있습니다.",
